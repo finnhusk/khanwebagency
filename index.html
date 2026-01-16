@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth bg-brand-dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khan Web Agency | প্রফেশনাল ওয়েব ডেভেলপার</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: '#050505', 
+                surface: '#121212', 
+                border: '#2a2a2a', 
+                accent: '#EAB308', 
+                text: '#ffffff', 
+                muted: '#a3a3a3',
+                cream: '#F4F1EA', 
+                ink: '#1a1a1a',
+              }
+            },
+            fontFamily: {
+              sans: ['"Noto Sans Bengali"', 'sans-serif'],
+            },
+            backgroundImage: {
+              'grid-pattern': "linear-gradient(to right, #333 1px, transparent 1px), linear-gradient(to bottom, #333 1px, transparent 1px)",
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@100..900&display=swap');
+      
+      body { 
+        font-family: 'Noto Sans Bengali', sans-serif; 
+        background-color: #050505;
+        color: #ffffff;
+        font-size: 19px;
+        overflow-x: hidden;
+      }
+      
+      h1, h2, h3, h4, h5, h6 {
+        font-weight: 700; 
+        letter-spacing: -0.01em;
+      }
+      p {
+        font-weight: 300; 
+        line-height: 1.8;
+      }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #050505;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #EAB308;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@0.344.0?external=react",
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react": "https://esm.sh/react@18.3.1",
+    "framer-motion": "https://esm.sh/framer-motion@10.18.0?external=react,react-dom"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-dark text-brand-text antialiased selection:bg-brand-accent selection:text-brand-dark">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
